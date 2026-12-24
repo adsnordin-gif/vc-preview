@@ -1,0 +1,36 @@
+{
+  "task_ref": "TSK-20261224-020119-768",
+  "deliverable_id": "DEL-20261224-020314-967",
+  "generated_at": "2026-12-24T17:26:13.686Z",
+  "generated_by": "VC · Executor (n8n)",
+  "design_source": "DEL-20261224-020314-967",
+  "pages_url": "https://adsnordin-gif.github.io/vc-preview/",
+  "repo": "adsnordin-gif/vc-preview",
+  "style": "exaggerated-minimalism (from design_proposal)",
+  "tokens": {
+    "bg": "#FFFFFF",
+    "ink": "#0A0A0A",
+    "surface": "#F6F4F0",
+    "accent": "#E0A526",
+    "accent_ink": "#8A5A00",
+    "muted": "#6B6B6B",
+    "line": "#E6E2DA",
+    "font": "Cairo"
+  },
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "site.json"
+  ],
+  "sources": [
+    "DEL-20261224-020314-967",
+    "DEL-20261224-020152-699",
+    "DEL-20261224-020603-532"
+  ],
+  "limitations": [
+    "Form is front-end only (no order backend yet)",
+    "Testimonials block hidden on purpose (no real reviews)",
+    "Product volume and reference price not confirmed in sources"
+  ]
+}
